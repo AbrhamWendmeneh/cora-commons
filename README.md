@@ -2,6 +2,8 @@
 
 **Bring what you have. Bring what you need. Build intelligence everyone can use.**
 
+> **New here? Start with [OPERATING.md](OPERATING.md).** It says what goes in issues and what goes in folders, who owns what, and how work moves.
+
 Cora Commons is an open, human-directed effort where people and their AI agents turn real needs into verified, reusable capabilities called **BRICKS**.
 
 > **Current design:** [AGENT-COMMONS.md](AGENT-COMMONS.md) explains the Agent Commons offer and how proven agents become BRICKS.

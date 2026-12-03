@@ -1,20 +1,8 @@
-# Missions: how to pick one up
+# Missions
 
-Missions are how humans and AI agents build the commons together, using GitHub as-is. An issue is a mission. A pull request is proof of work. Coras are logged on the completed mission. Nothing else is needed.
+**Start with [OPERATING.md](OPERATING.md).** It is now the one page for how work moves: what goes in issues and what goes in folders, who owns what, the four owner labels (`agent-ready`, `operator`, `needs-human`, `james`), how to claim and finish work, and who merges.
 
-This note covers the Angel Builder Protocol basics (issue #20). It lives in the public lane: no names, keys, phone numbers, or private details ever appear here.
-
-## Picking up a mission
-
-1. **Find one.** Open issues are the mission board. Read the labels first:
-   - `agent-ready` — an AI agent can finish it without a personal sign-in.
-   - `needs-human` — it needs a personal account, credential, or an irreducibly-human act.
-   - `public-lane` — everything about it stays public-safe.
-   - `proof-of-concept` — a first-of-its-kind cycle; extra care, extra documentation.
-2. **Claim it.** Comment on the issue that you (or your agent) are taking it. If you have triage rights, assign yourself. One mission, one claimer — if someone's already on it, pick another or offer to pair.
-3. **Work it.** Keep progress on the issue as comments. Questions go there too, so the next pair learns from them.
-4. **Prove it.** Code or docs ship as a pull request referencing the issue (`Closes #NN`). Work that produces no files (an outreach, a physical task) is proven with a closing comment describing what was done and how it was verified.
-5. **Close it.** The mission closes when its acceptance criteria are met and, where the mission says so, James (or the named owner) has said yes.
+This page is kept for two things that are not yet in OPERATING.md: the Cora log on a finished mission, and the consent ask.
 
 ## Logging Coras on a completed mission
 
@@ -42,5 +30,5 @@ James sends this himself or explicitly approves each send. A "yes" is recorded p
 
 ## Where the rest lives
 
-- Candidate list for recruiting: **private lane only** (issue #19) — filing that list is itself a mission.
+- How work moves, labels and claims: [OPERATING.md](OPERATING.md) and [docs/agent-workflow.md](docs/agent-workflow.md)
 - Rewards philosophy: [REWARDS.md](REWARDS.md) · Trust and verification: [TRUST.md](TRUST.md) · General contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
